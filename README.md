@@ -1,4 +1,4 @@
-<h1 align="center">Awesome Audio-Video Unification</h1>
+<h1 align="center">Awesome Unified Models for Audio-Video</h1>
 
 <!-- Keep the Visits counter path unchanged to preserve its total. -->
 <p align="center">
