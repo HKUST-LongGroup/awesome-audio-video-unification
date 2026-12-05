@@ -522,11 +522,12 @@ The catalog covers all 354 references cited in the survey. Each taxonomy leaf is
 If this survey is useful to your work, please cite it. For an individual model, dataset, or benchmark, cite the original work listed in its table.
 
 ```bibtex
-@misc{2611.awesome-audio-video-unification,
+@article{pham2026unifying,
       title={Unifying Audio-Video Understanding and Generation: Foundations, Taxonomies, and Architectures},
       author={Kien T. Pham and Zhenqi He and Yanghao Wang and Qifeng Chen and Long Chen},
       year={2026},
       publisher={alphaXiv},
+      doi={10.83249/4wmj-g708},
       url={https://www.alphaxiv.org/abs/2611.awesome-audio-video-unification},
 }
 ```
