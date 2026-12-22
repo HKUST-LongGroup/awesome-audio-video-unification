@@ -523,11 +523,9 @@ If this survey is useful to your work, please cite it. For an individual model, 
 
 ```bibtex
 @article{pham2026unifying,
-      title={Unifying Audio-Video Understanding and Generation: Foundations, Taxonomies, and Architectures},
-      author={Kien T. Pham and Zhenqi He and Yanghao Wang and Qifeng Chen and Long Chen},
-      year={2026},
-      publisher={alphaXiv},
-      doi={10.83249/4wmj-g708},
-      url={https://www.alphaxiv.org/abs/2611.awesome-audio-video-unification},
+  title={Unifying Audio-Video Understanding and Generation: Foundations, Taxonomies, and Architectures},
+  author={Pham, Kien T and He, Zhenqi and Wang, Yanghao and Chen, Qifeng and Chen, Long},
+  journal={ResearchGate Preprint, 2026},
+  year={2026}
 }
 ```
